@@ -16,6 +16,7 @@ What's new in [Inverloch Prime](https://inverloch.prime3d.au/), newest first. Th
 - **Shack Bay's stairs** now take you all the way down to the sand.
 - **Escape Artist** ends with a final dash to a getaway helicopter.
 - **Tidied up:** Go to, Join a friend and Settings are easier to use, and there are fewer parked cars in the way.
+- **The privacy note** in Settings now says which places were built from photos taken inside, such as The Hub.
 
 ## 29 December 2026
 
