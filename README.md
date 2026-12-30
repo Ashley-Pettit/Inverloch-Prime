@@ -49,7 +49,7 @@ It isn't an official map. Please don't use it to dig, build, or make flood or sa
 
 You don't need to know any code. [Open an issue](https://github.com/Ashley-Pettit/Inverloch-Prime/issues/new/choose) and tell us what looks wrong or what you'd like to see. Issues are public, so leave out phone numbers, addresses and anything else private.
 
-If it's your home or business and you'd like something changed, email [ashley@digital380.com.au](mailto:ashley@digital380.com.au) instead.
+If it's your home or business and you'd like something changed, email [inverloch3d@gmail.com](mailto:inverloch3d@gmail.com) instead.
 
 ## Good to know
 
