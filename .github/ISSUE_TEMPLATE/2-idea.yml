@@ -1,0 +1,13 @@
+name: Share an idea
+description: A place, a feature or a local story you'd like to see in town.
+title: "Idea: "
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for the idea. This is public, so please leave out anything private.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to see?
+    validations:
+      required: true

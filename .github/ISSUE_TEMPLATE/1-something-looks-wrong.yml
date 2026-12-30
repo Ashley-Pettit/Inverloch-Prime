@@ -1,0 +1,26 @@
+name: Something looks wrong
+description: A building, street, sign or button that isn't right.
+title: "Looks wrong: "
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for helping. This is public, so please leave out anything private.
+  - type: input
+    id: where
+    attributes:
+      label: Where is it?
+      placeholder: The corner of A'Beckett and Reilly Streets
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What's wrong, and what should it look like?
+      description: Drag in a screenshot or a recent photo if you have one.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Your phone or computer, and the version at the bottom of Settings
+      description: Only needed if something isn't working.
